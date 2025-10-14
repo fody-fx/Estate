@@ -1,0 +1,117 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+#hero-land {
+    margin-top: 5px;
+}
+
+.hero-text {
+    position: relative;
+    margin-top: 90px;
+}
+
+.hero-text .hero-first {
+    font-size: 50px;
+}
+
+.hero-text .hero-second {
+    font-size: 15px;
+}
+
+.input-group>.form-control,
+.input-group>.input-group-text {
+    border-radius: 80px
+}
+
+.input-group-text {
+    margin-left: -40px;
+}
+
+.arrow-btn {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: none;
+    background-color: #ccc;
+    color: white;
+}
+
+.arrow-btn.active {
+    background-color: #00b894;
+}
+
+.icon-text {
+    font-size: 14px;
+    color: #666;
+}
+
+.status-badge {
+    font-size: 12px;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-weight: 500;
+}
+
+.badge-available {
+    background-color: #d1f3ea;
+    color: #00b894;
+}
+
+.badge-new {
+    background-color: #e6f0fb;
+    color: #3390ec;
+}
+
+.location-check i {
+    color: #00b894;
+}
+
+#request-section {
+    background-color: whitesmoke;
+}
+
+#just {
+    margin-left: 180px;
+}
+
+#text-request {
+    margin-left: 120px;
+}
+
+#text-first {
+    font-family: PolySans;
+    font-weight: bold;
+    font-size: 50px;
+    line-height: 72px;
+    letter-spacing: -2%;
+    vertical-align: middle;
+    color: #0D0D0D;
+}
+
+.icon-logo i{
+    border: 1px solid gray;
+    height: 50px;
+    width: 50px;
+    border-radius: 50px;
+    text-align: center;
+    padding-top: 17px;
+    margin-bottom: 30px;
+}
+#body-footer{
+    margin-top: 150px;
+}
+#hero-button .btn-pill{
+    background-color: #00b894;
+}
+#hero-button .btn-stem{
+    color: #00b894;
+    border: 1px solid #00b894 ;
+}
+#request-image{
+  
+    margin-bottom: -50px;
+}
+
